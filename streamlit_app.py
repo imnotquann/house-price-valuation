@@ -136,9 +136,9 @@ def main():
     payload = listing_form()
     r, source = get_estimate(payload)
 
-    a, b, c = st.columns(3)
+    a, b, c = st.columns([1, 1.25, 1])
     a.metric("Estimated price", f"${r['estimate']:,}")
-    b.metric("90 % range", f"${r['range_90'][0] / 1000:,.0f}k to ${r['range_90'][1] / 1000:,.0f}k")
+    b.metric("90 % range", f"${r['range_90'][0] / 1000:,.0f}k–${r['range_90'][1] / 1000:,.0f}k")
     c.metric("Confidence", r["confidence"], f"± {r['half_width_pct']:.0f} % (80 % range)", delta_color="off", delta_arrow="off")
     for note in r["notes"]:
         st.info(note)

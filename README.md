@@ -2,8 +2,8 @@
 
 Estimates the market price of a home, with a range that says how sure the estimate is. Business Analytics group project.
 
-- **API:** _add the Render link_
-- **Valuation tool and monitoring:** _add the Streamlit link_
+- **API:** https://ames-valuation-api.onrender.com ([documentation](https://ames-valuation-api.onrender.com/docs))
+- **Valuation tool and monitoring:** https://ames-house-valuation.streamlit.app
 
 ## Results
 
