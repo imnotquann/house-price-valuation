@@ -1,0 +1,42 @@
+source,field,issue,rows,action,reason
+Kaggle,row,duplicate,0,dropped,check only
+Kaggle,BsmtExposure,blank although basement exists,1,most common grade,isolated omission
+Kaggle,BsmtFinType2,blank although basement exists,1,most common grade,isolated omission
+Kaggle,Alley,missing,1369,set to 'None',blank means the house has none
+Kaggle,BsmtQual,missing,37,set to 'None',blank means the house has none
+Kaggle,BsmtCond,missing,37,set to 'None',blank means the house has none
+Kaggle,BsmtExposure,missing,37,set to 'None',blank means the house has none
+Kaggle,BsmtFinType1,missing,37,set to 'None',blank means the house has none
+Kaggle,BsmtFinType2,missing,37,set to 'None',blank means the house has none
+Kaggle,FireplaceQu,missing,690,set to 'None',blank means the house has none
+Kaggle,GarageType,missing,81,set to 'None',blank means the house has none
+Kaggle,GarageFinish,missing,81,set to 'None',blank means the house has none
+Kaggle,GarageQual,missing,81,set to 'None',blank means the house has none
+Kaggle,GarageCond,missing,81,set to 'None',blank means the house has none
+Kaggle,PoolQC,missing,1453,set to 'None',blank means the house has none
+Kaggle,Fence,missing,1179,set to 'None',blank means the house has none
+Kaggle,MiscFeature,missing,1406,set to 'None',blank means the house has none
+Kaggle,LotFrontage,missing,259,neighbourhood median,lots in one subdivision are alike
+Kaggle,GarageYrBlt,missing,81,YearBuilt,"no garage; placeholder only, not a model input"
+Kaggle,Electrical,missing,1,mode,"one home, 91 % share the mode"
+Kaggle,"MasVnrType, MasVnrArea",missing,8,None / 0,other 'None' homes have area 0
+Kaggle,MasVnrArea,1 sq ft of 'None' veneer,2,set to 0,typing artefact
+Kaggle,MasVnrType,area recorded but type 'None',3,set to BrkFace,most common veneer
+Kaggle,MasVnrType,type recorded but area 0,2,set to None,no veneer to describe
+Kaggle,Exterior2nd,spelled differently from Exterior1st,105,harmonised,"same material, two codes"
+Kaggle,MSZoning,label 'C (all)',10,renamed C,consistent zoning codes
+Kaggle,YearRemodAdd,after the sale,1,capped at YrSold,negative age otherwise
+listing feed,"list_date, sale_date",two date formats,328,parsed to ISO,two agencies export MM/DD/YYYY
+listing feed,property_type,22 spellings of 5 types,454,mapped to canonical label,free-text field filled in by agents
+listing feed,row,exact duplicate,7,dropped,same upload twice
+listing feed,row,same home reposted,29,kept first listing id,a home can only close once on a given date
+listing feed,dist_school_km,> 15 km inside a 12 km wide city,15,divided by 1000,values match metres
+listing feed,days_on_market,negative,10,sign flipped,start and end typed in the wrong order
+listing feed,renovation_year,after the sale,8,minus 100 years,century typo; corrected value equals YearRemodAdd
+listing feed,renovation_cost_usd,more than building a new house,5,divided by 100,cents typed as dollars
+listing feed,latitude,missing,15,neighbourhood median,location varies little inside one
+listing feed,longitude,missing,15,neighbourhood median,location varies little inside one
+listing feed,dist_hospital_km,missing,29,neighbourhood median,location varies little inside one
+listing feed,dist_transit_km,missing,44,neighbourhood median,location varies little inside one
+listing feed,days_on_market,missing,36,sale date - list date - 37,37 days is the average contract-to-closing lag
+merged,"GrLivArea, SalePrice",> 4000 sq ft sold > 3 robust SD below normal USD/sq ft,2,"flagged, excluded from training",unfinished 'Partial' sales; price does not describe the finished house

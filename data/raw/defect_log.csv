@@ -1,0 +1,957 @@
+listing_id,column,defect
+AMS101440,property_type,label variant
+AMS101029,property_type,label variant
+AMS100076,property_type,label variant
+AMS100842,property_type,label variant
+AMS101030,property_type,label variant
+AMS100611,property_type,label variant
+AMS101073,property_type,label variant
+AMS100898,property_type,label variant
+AMS100400,property_type,label variant
+AMS100397,property_type,label variant
+AMS100746,property_type,label variant
+AMS100334,property_type,label variant
+AMS100069,property_type,label variant
+AMS100625,property_type,label variant
+AMS100448,property_type,label variant
+AMS100183,property_type,label variant
+AMS100153,property_type,label variant
+AMS100781,property_type,label variant
+AMS101074,property_type,label variant
+AMS100415,property_type,label variant
+AMS101256,property_type,label variant
+AMS100321,property_type,label variant
+AMS100946,property_type,label variant
+AMS100184,property_type,label variant
+AMS101008,property_type,label variant
+AMS100152,property_type,label variant
+AMS101430,property_type,label variant
+AMS100740,property_type,label variant
+AMS101054,property_type,label variant
+AMS101293,property_type,label variant
+AMS100589,property_type,label variant
+AMS101291,property_type,label variant
+AMS100710,property_type,label variant
+AMS100137,property_type,label variant
+AMS100982,property_type,label variant
+AMS100954,property_type,label variant
+AMS100683,property_type,label variant
+AMS101386,property_type,label variant
+AMS100095,property_type,label variant
+AMS100077,property_type,label variant
+AMS100345,property_type,label variant
+AMS101149,property_type,label variant
+AMS101102,property_type,label variant
+AMS100332,property_type,label variant
+AMS101026,property_type,label variant
+AMS101340,property_type,label variant
+AMS100182,property_type,label variant
+AMS100256,property_type,label variant
+AMS100964,property_type,label variant
+AMS100583,property_type,label variant
+AMS101455,property_type,label variant
+AMS100234,property_type,label variant
+AMS101290,property_type,label variant
+AMS101372,property_type,label variant
+AMS101250,property_type,label variant
+AMS101412,property_type,label variant
+AMS101114,property_type,label variant
+AMS101180,property_type,label variant
+AMS100072,property_type,label variant
+AMS100953,property_type,label variant
+AMS100624,property_type,label variant
+AMS100365,property_type,label variant
+AMS100240,property_type,label variant
+AMS100691,property_type,label variant
+AMS100569,property_type,label variant
+AMS100228,property_type,label variant
+AMS101226,property_type,label variant
+AMS100889,property_type,label variant
+AMS100302,property_type,label variant
+AMS100378,property_type,label variant
+AMS100286,property_type,label variant
+AMS100591,property_type,label variant
+AMS100325,property_type,label variant
+AMS100507,property_type,label variant
+AMS100779,property_type,label variant
+AMS101346,property_type,label variant
+AMS101238,property_type,label variant
+AMS100867,property_type,label variant
+AMS100138,property_type,label variant
+AMS100928,property_type,label variant
+AMS101157,property_type,label variant
+AMS100004,property_type,label variant
+AMS101072,property_type,label variant
+AMS100306,property_type,label variant
+AMS100220,property_type,label variant
+AMS101449,property_type,label variant
+AMS100399,property_type,label variant
+AMS101376,property_type,label variant
+AMS100112,property_type,label variant
+AMS100216,property_type,label variant
+AMS101107,property_type,label variant
+AMS101247,property_type,label variant
+AMS100923,property_type,label variant
+AMS100857,property_type,label variant
+AMS100648,property_type,label variant
+AMS100163,property_type,label variant
+AMS101023,property_type,label variant
+AMS100755,property_type,label variant
+AMS101244,property_type,label variant
+AMS100342,property_type,label variant
+AMS100054,property_type,label variant
+AMS100063,property_type,label variant
+AMS100460,property_type,label variant
+AMS100293,property_type,label variant
+AMS100031,property_type,label variant
+AMS101314,property_type,label variant
+AMS101043,property_type,label variant
+AMS100346,property_type,label variant
+AMS101048,property_type,label variant
+AMS101146,property_type,label variant
+AMS100164,property_type,label variant
+AMS101274,property_type,label variant
+AMS101152,property_type,label variant
+AMS100951,property_type,label variant
+AMS101148,property_type,label variant
+AMS100957,property_type,label variant
+AMS101141,property_type,label variant
+AMS100271,property_type,label variant
+AMS100684,property_type,label variant
+AMS100861,property_type,label variant
+AMS101257,property_type,label variant
+AMS101041,property_type,label variant
+AMS101012,property_type,label variant
+AMS101452,property_type,label variant
+AMS100688,property_type,label variant
+AMS100083,property_type,label variant
+AMS100298,property_type,label variant
+AMS100798,property_type,label variant
+AMS101268,property_type,label variant
+AMS101158,property_type,label variant
+AMS100320,property_type,label variant
+AMS100531,property_type,label variant
+AMS101203,property_type,label variant
+AMS101193,property_type,label variant
+AMS100006,property_type,label variant
+AMS100016,property_type,label variant
+AMS100985,property_type,label variant
+AMS100246,property_type,label variant
+AMS101382,property_type,label variant
+AMS100225,property_type,label variant
+AMS100070,property_type,label variant
+AMS100314,property_type,label variant
+AMS100722,property_type,label variant
+AMS100396,property_type,label variant
+AMS101007,property_type,label variant
+AMS100538,property_type,label variant
+AMS101004,property_type,label variant
+AMS100599,property_type,label variant
+AMS100062,property_type,label variant
+AMS100350,property_type,label variant
+AMS100427,property_type,label variant
+AMS100418,property_type,label variant
+AMS101119,property_type,label variant
+AMS100670,property_type,label variant
+AMS100354,property_type,label variant
+AMS101354,property_type,label variant
+AMS100482,property_type,label variant
+AMS101262,property_type,label variant
+AMS101160,property_type,label variant
+AMS101320,property_type,label variant
+AMS101178,property_type,label variant
+AMS100356,property_type,label variant
+AMS100266,property_type,label variant
+AMS100060,property_type,label variant
+AMS100135,property_type,label variant
+AMS101284,property_type,label variant
+AMS100630,property_type,label variant
+AMS100598,property_type,label variant
+AMS101266,property_type,label variant
+AMS101010,property_type,label variant
+AMS101134,property_type,label variant
+AMS101419,property_type,label variant
+AMS100768,property_type,label variant
+AMS100279,property_type,label variant
+AMS101000,property_type,label variant
+AMS100738,property_type,label variant
+AMS101132,property_type,label variant
+AMS101101,property_type,label variant
+AMS101183,property_type,label variant
+AMS100657,property_type,label variant
+AMS101433,property_type,label variant
+AMS100851,property_type,label variant
+AMS100289,property_type,label variant
+AMS100491,property_type,label variant
+AMS100157,property_type,label variant
+AMS100836,property_type,label variant
+AMS100307,property_type,label variant
+AMS101031,property_type,label variant
+AMS101421,property_type,label variant
+AMS101361,property_type,label variant
+AMS101233,property_type,label variant
+AMS100381,property_type,label variant
+AMS101394,property_type,label variant
+AMS100801,property_type,label variant
+AMS100239,property_type,label variant
+AMS100925,property_type,label variant
+AMS100382,property_type,label variant
+AMS100539,property_type,label variant
+AMS101296,property_type,label variant
+AMS100363,property_type,label variant
+AMS100884,property_type,label variant
+AMS101001,property_type,label variant
+AMS101197,property_type,label variant
+AMS100514,property_type,label variant
+AMS100859,property_type,label variant
+AMS100048,property_type,label variant
+AMS100647,property_type,label variant
+AMS100295,property_type,label variant
+AMS100018,property_type,label variant
+AMS101415,property_type,label variant
+AMS100748,property_type,label variant
+AMS100049,property_type,label variant
+AMS101028,property_type,label variant
+AMS100035,property_type,label variant
+AMS100955,property_type,label variant
+AMS101116,property_type,label variant
+AMS101142,property_type,label variant
+AMS100886,property_type,label variant
+AMS101067,property_type,label variant
+AMS100090,property_type,label variant
+AMS100410,property_type,label variant
+AMS100897,property_type,label variant
+AMS101246,property_type,label variant
+AMS101058,property_type,label variant
+AMS100804,property_type,label variant
+AMS100788,property_type,label variant
+AMS100838,property_type,label variant
+AMS100610,property_type,label variant
+AMS100584,property_type,label variant
+AMS101328,property_type,label variant
+AMS100972,property_type,label variant
+AMS101204,property_type,label variant
+AMS101456,property_type,label variant
+AMS101280,property_type,label variant
+AMS100476,property_type,label variant
+AMS100932,property_type,label variant
+AMS100828,property_type,label variant
+AMS100436,property_type,label variant
+AMS100604,property_type,label variant
+AMS100199,property_type,label variant
+AMS101367,property_type,label variant
+AMS100785,property_type,label variant
+AMS101088,property_type,label variant
+AMS100734,property_type,label variant
+AMS100681,property_type,label variant
+AMS100698,property_type,label variant
+AMS100608,property_type,label variant
+AMS100223,property_type,label variant
+AMS100313,property_type,label variant
+AMS100789,property_type,label variant
+AMS100128,property_type,label variant
+AMS100846,property_type,label variant
+AMS100603,property_type,label variant
+AMS101323,property_type,label variant
+AMS100466,property_type,label variant
+AMS100829,property_type,label variant
+AMS100981,property_type,label variant
+AMS101429,property_type,label variant
+AMS100412,property_type,label variant
+AMS101416,property_type,label variant
+AMS100640,property_type,label variant
+AMS100663,property_type,label variant
+AMS100631,property_type,label variant
+AMS100213,property_type,label variant
+AMS100079,property_type,label variant
+AMS101115,property_type,label variant
+AMS101108,property_type,label variant
+AMS100101,property_type,label variant
+AMS101090,property_type,label variant
+AMS100446,property_type,label variant
+AMS100254,property_type,label variant
+AMS100014,property_type,label variant
+AMS100429,property_type,label variant
+AMS100910,property_type,label variant
+AMS100111,property_type,label variant
+AMS101162,property_type,label variant
+AMS100969,property_type,label variant
+AMS101103,property_type,label variant
+AMS100394,property_type,label variant
+AMS100739,property_type,label variant
+AMS100130,property_type,label variant
+AMS100800,property_type,label variant
+AMS100726,property_type,label variant
+AMS100030,property_type,label variant
+AMS100380,property_type,label variant
+AMS100506,property_type,label variant
+AMS100674,property_type,label variant
+AMS100890,property_type,label variant
+AMS100156,property_type,label variant
+AMS100724,property_type,label variant
+AMS101185,property_type,label variant
+AMS100002,property_type,label variant
+AMS101117,property_type,label variant
+AMS100129,property_type,label variant
+AMS101063,property_type,label variant
+AMS100891,property_type,label variant
+AMS100709,property_type,label variant
+AMS100547,property_type,label variant
+AMS100005,property_type,label variant
+AMS100600,property_type,label variant
+AMS100200,property_type,label variant
+AMS100882,property_type,label variant
+AMS101261,property_type,label variant
+AMS100540,property_type,label variant
+AMS100259,property_type,label variant
+AMS100475,property_type,label variant
+AMS101061,property_type,label variant
+AMS100029,property_type,label variant
+AMS101126,property_type,label variant
+AMS100530,property_type,label variant
+AMS101338,property_type,label variant
+AMS101032,property_type,label variant
+AMS100473,property_type,label variant
+AMS100219,property_type,label variant
+AMS100713,property_type,label variant
+AMS100716,property_type,label variant
+AMS100714,property_type,label variant
+AMS100329,property_type,label variant
+AMS100318,property_type,label variant
+AMS100745,property_type,label variant
+AMS101389,property_type,label variant
+AMS100390,property_type,label variant
+AMS100270,property_type,label variant
+AMS100386,property_type,label variant
+AMS100820,property_type,label variant
+AMS101307,property_type,label variant
+AMS100113,property_type,label variant
+AMS101315,property_type,label variant
+AMS100462,property_type,label variant
+AMS100814,property_type,label variant
+AMS100435,property_type,label variant
+AMS100308,property_type,label variant
+AMS101172,property_type,label variant
+AMS100772,property_type,label variant
+AMS100093,property_type,label variant
+AMS101045,property_type,label variant
+AMS101371,property_type,label variant
+AMS100973,property_type,label variant
+AMS101411,property_type,label variant
+AMS100997,property_type,label variant
+AMS101052,property_type,label variant
+AMS100237,property_type,label variant
+AMS100408,property_type,label variant
+AMS100261,property_type,label variant
+AMS100360,property_type,label variant
+AMS100940,property_type,label variant
+AMS100585,property_type,label variant
+AMS101431,property_type,label variant
+AMS100731,property_type,label variant
+AMS101016,property_type,label variant
+AMS100675,property_type,label variant
+AMS100067,property_type,label variant
+AMS100975,property_type,label variant
+AMS100450,property_type,label variant
+AMS100467,property_type,label variant
+AMS100673,property_type,label variant
+AMS100830,property_type,label variant
+AMS100759,property_type,label variant
+AMS100100,property_type,label variant
+AMS100115,property_type,label variant
+AMS101109,property_type,label variant
+AMS101388,property_type,label variant
+AMS101317,property_type,label variant
+AMS100201,property_type,label variant
+AMS101365,property_type,label variant
+AMS101355,property_type,label variant
+AMS101219,property_type,label variant
+AMS100162,property_type,label variant
+AMS101195,property_type,label variant
+AMS101385,property_type,label variant
+AMS101124,property_type,label variant
+AMS101400,property_type,label variant
+AMS100235,property_type,label variant
+AMS100353,property_type,label variant
+AMS100198,property_type,label variant
+AMS100428,property_type,label variant
+AMS100712,property_type,label variant
+AMS100341,property_type,label variant
+AMS100559,property_type,label variant
+AMS100131,property_type,label variant
+AMS100561,property_type,label variant
+AMS100338,property_type,label variant
+AMS101305,property_type,label variant
+AMS100554,property_type,label variant
+AMS101303,property_type,label variant
+AMS101159,property_type,label variant
+AMS100190,property_type,label variant
+AMS100518,property_type,label variant
+AMS100024,property_type,label variant
+AMS101263,property_type,label variant
+AMS101298,property_type,label variant
+AMS100092,property_type,label variant
+AMS100331,property_type,label variant
+AMS100262,property_type,label variant
+AMS100094,property_type,label variant
+AMS101218,property_type,label variant
+AMS101216,property_type,label variant
+AMS100913,property_type,label variant
+AMS100461,property_type,label variant
+AMS100457,property_type,label variant
+AMS100080,property_type,label variant
+AMS101230,property_type,label variant
+AMS100481,property_type,label variant
+AMS100291,property_type,label variant
+AMS101401,property_type,label variant
+AMS100545,property_type,label variant
+AMS100529,property_type,label variant
+AMS101077,property_type,label variant
+AMS100626,property_type,label variant
+AMS100941,property_type,label variant
+AMS100132,property_type,label variant
+AMS100324,property_type,label variant
+AMS100708,property_type,label variant
+AMS100287,property_type,label variant
+AMS100479,property_type,label variant
+AMS100127,property_type,label variant
+AMS100551,property_type,label variant
+AMS100351,property_type,label variant
+AMS100762,property_type,label variant
+AMS101025,property_type,label variant
+AMS100283,property_type,label variant
+AMS100086,property_type,label variant
+AMS101210,property_type,label variant
+AMS100388,property_type,label variant
+AMS101179,property_type,label variant
+AMS100878,property_type,label variant
+AMS100869,property_type,label variant
+AMS100204,property_type,label variant
+AMS100655,property_type,label variant
+AMS100921,property_type,label variant
+AMS100990,property_type,label variant
+AMS100023,property_type,label variant
+AMS100417,property_type,label variant
+AMS100601,property_type,label variant
+AMS100282,property_type,label variant
+AMS100799,property_type,label variant
+AMS100275,property_type,label variant
+AMS100025,property_type,label variant
+AMS100189,list_date/sale_date,US date format
+AMS100379,list_date/sale_date,US date format
+AMS100606,list_date/sale_date,US date format
+AMS100876,list_date/sale_date,US date format
+AMS101377,list_date/sale_date,US date format
+AMS100383,list_date/sale_date,US date format
+AMS100200,list_date/sale_date,US date format
+AMS101181,list_date/sale_date,US date format
+AMS100130,list_date/sale_date,US date format
+AMS100382,list_date/sale_date,US date format
+AMS101018,list_date/sale_date,US date format
+AMS101198,list_date/sale_date,US date format
+AMS100682,list_date/sale_date,US date format
+AMS100271,list_date/sale_date,US date format
+AMS101307,list_date/sale_date,US date format
+AMS100129,list_date/sale_date,US date format
+AMS100451,list_date/sale_date,US date format
+AMS100886,list_date/sale_date,US date format
+AMS100118,list_date/sale_date,US date format
+AMS100479,list_date/sale_date,US date format
+AMS100124,list_date/sale_date,US date format
+AMS100003,list_date/sale_date,US date format
+AMS100712,list_date/sale_date,US date format
+AMS100521,list_date/sale_date,US date format
+AMS101372,list_date/sale_date,US date format
+AMS100288,list_date/sale_date,US date format
+AMS101201,list_date/sale_date,US date format
+AMS101349,list_date/sale_date,US date format
+AMS100926,list_date/sale_date,US date format
+AMS100948,list_date/sale_date,US date format
+AMS101243,list_date/sale_date,US date format
+AMS101183,list_date/sale_date,US date format
+AMS100078,list_date/sale_date,US date format
+AMS101032,list_date/sale_date,US date format
+AMS100128,list_date/sale_date,US date format
+AMS101305,list_date/sale_date,US date format
+AMS100930,list_date/sale_date,US date format
+AMS100066,list_date/sale_date,US date format
+AMS100195,list_date/sale_date,US date format
+AMS100354,list_date/sale_date,US date format
+AMS100137,list_date/sale_date,US date format
+AMS100610,list_date/sale_date,US date format
+AMS100088,list_date/sale_date,US date format
+AMS100046,list_date/sale_date,US date format
+AMS100539,list_date/sale_date,US date format
+AMS100853,list_date/sale_date,US date format
+AMS100153,list_date/sale_date,US date format
+AMS100739,list_date/sale_date,US date format
+AMS100647,list_date/sale_date,US date format
+AMS100592,list_date/sale_date,US date format
+AMS100443,list_date/sale_date,US date format
+AMS101099,list_date/sale_date,US date format
+AMS100202,list_date/sale_date,US date format
+AMS101214,list_date/sale_date,US date format
+AMS100349,list_date/sale_date,US date format
+AMS100561,list_date/sale_date,US date format
+AMS100714,list_date/sale_date,US date format
+AMS100344,list_date/sale_date,US date format
+AMS100798,list_date/sale_date,US date format
+AMS101362,list_date/sale_date,US date format
+AMS100101,list_date/sale_date,US date format
+AMS101013,list_date/sale_date,US date format
+AMS101256,list_date/sale_date,US date format
+AMS101317,list_date/sale_date,US date format
+AMS101180,list_date/sale_date,US date format
+AMS100421,list_date/sale_date,US date format
+AMS100518,list_date/sale_date,US date format
+AMS100740,list_date/sale_date,US date format
+AMS100597,list_date/sale_date,US date format
+AMS101291,list_date/sale_date,US date format
+AMS101440,list_date/sale_date,US date format
+AMS100626,list_date/sale_date,US date format
+AMS101415,list_date/sale_date,US date format
+AMS101354,list_date/sale_date,US date format
+AMS100675,list_date/sale_date,US date format
+AMS101184,list_date/sale_date,US date format
+AMS100225,list_date/sale_date,US date format
+AMS100550,list_date/sale_date,US date format
+AMS100958,list_date/sale_date,US date format
+AMS100519,list_date/sale_date,US date format
+AMS100292,list_date/sale_date,US date format
+AMS100538,list_date/sale_date,US date format
+AMS100305,list_date/sale_date,US date format
+AMS100950,list_date/sale_date,US date format
+AMS100122,list_date/sale_date,US date format
+AMS100112,list_date/sale_date,US date format
+AMS100111,list_date/sale_date,US date format
+AMS100030,list_date/sale_date,US date format
+AMS101049,list_date/sale_date,US date format
+AMS100070,list_date/sale_date,US date format
+AMS100591,list_date/sale_date,US date format
+AMS100266,list_date/sale_date,US date format
+AMS100413,list_date/sale_date,US date format
+AMS101269,list_date/sale_date,US date format
+AMS101263,list_date/sale_date,US date format
+AMS100838,list_date/sale_date,US date format
+AMS101357,list_date/sale_date,US date format
+AMS100235,list_date/sale_date,US date format
+AMS101353,list_date/sale_date,US date format
+AMS100977,list_date/sale_date,US date format
+AMS100748,list_date/sale_date,US date format
+AMS100736,list_date/sale_date,US date format
+AMS100174,list_date/sale_date,US date format
+AMS100623,list_date/sale_date,US date format
+AMS100766,list_date/sale_date,US date format
+AMS100082,list_date/sale_date,US date format
+AMS101453,list_date/sale_date,US date format
+AMS101296,list_date/sale_date,US date format
+AMS100326,list_date/sale_date,US date format
+AMS100252,list_date/sale_date,US date format
+AMS100295,list_date/sale_date,US date format
+AMS100466,list_date/sale_date,US date format
+AMS100068,list_date/sale_date,US date format
+AMS100217,list_date/sale_date,US date format
+AMS101342,list_date/sale_date,US date format
+AMS100586,list_date/sale_date,US date format
+AMS100236,list_date/sale_date,US date format
+AMS100095,list_date/sale_date,US date format
+AMS101231,list_date/sale_date,US date format
+AMS100765,list_date/sale_date,US date format
+AMS100457,list_date/sale_date,US date format
+AMS100939,list_date/sale_date,US date format
+AMS100603,list_date/sale_date,US date format
+AMS100293,list_date/sale_date,US date format
+AMS100918,list_date/sale_date,US date format
+AMS100159,list_date/sale_date,US date format
+AMS100781,list_date/sale_date,US date format
+AMS100657,list_date/sale_date,US date format
+AMS101330,list_date/sale_date,US date format
+AMS100619,list_date/sale_date,US date format
+AMS101364,list_date/sale_date,US date format
+AMS100301,list_date/sale_date,US date format
+AMS101079,list_date/sale_date,US date format
+AMS100546,list_date/sale_date,US date format
+AMS101038,list_date/sale_date,US date format
+AMS100055,list_date/sale_date,US date format
+AMS100173,list_date/sale_date,US date format
+AMS100331,list_date/sale_date,US date format
+AMS100589,list_date/sale_date,US date format
+AMS101185,list_date/sale_date,US date format
+AMS101303,list_date/sale_date,US date format
+AMS100007,list_date/sale_date,US date format
+AMS101397,list_date/sale_date,US date format
+AMS100532,list_date/sale_date,US date format
+AMS100461,list_date/sale_date,US date format
+AMS101134,list_date/sale_date,US date format
+AMS100072,list_date/sale_date,US date format
+AMS101398,list_date/sale_date,US date format
+AMS100310,list_date/sale_date,US date format
+AMS100957,list_date/sale_date,US date format
+AMS101299,list_date/sale_date,US date format
+AMS101197,list_date/sale_date,US date format
+AMS100882,list_date/sale_date,US date format
+AMS101240,list_date/sale_date,US date format
+AMS101031,list_date/sale_date,US date format
+AMS100733,list_date/sale_date,US date format
+AMS100151,list_date/sale_date,US date format
+AMS101041,list_date/sale_date,US date format
+AMS101142,list_date/sale_date,US date format
+AMS100010,list_date/sale_date,US date format
+AMS100406,list_date/sale_date,US date format
+AMS101136,list_date/sale_date,US date format
+AMS100800,list_date/sale_date,US date format
+AMS100533,list_date/sale_date,US date format
+AMS100418,list_date/sale_date,US date format
+AMS101450,list_date/sale_date,US date format
+AMS100782,list_date/sale_date,US date format
+AMS100052,list_date/sale_date,US date format
+AMS101194,list_date/sale_date,US date format
+AMS100638,list_date/sale_date,US date format
+AMS101236,list_date/sale_date,US date format
+AMS100249,list_date/sale_date,US date format
+AMS100860,list_date/sale_date,US date format
+AMS101449,list_date/sale_date,US date format
+AMS100784,list_date/sale_date,US date format
+AMS100856,list_date/sale_date,US date format
+AMS100335,list_date/sale_date,US date format
+AMS101102,list_date/sale_date,US date format
+AMS100848,list_date/sale_date,US date format
+AMS101260,list_date/sale_date,US date format
+AMS101138,list_date/sale_date,US date format
+AMS100257,list_date/sale_date,US date format
+AMS101328,list_date/sale_date,US date format
+AMS101408,list_date/sale_date,US date format
+AMS100959,list_date/sale_date,US date format
+AMS100902,list_date/sale_date,US date format
+AMS100403,list_date/sale_date,US date format
+AMS100808,list_date/sale_date,US date format
+AMS100721,list_date/sale_date,US date format
+AMS100786,list_date/sale_date,US date format
+AMS100554,list_date/sale_date,US date format
+AMS101439,list_date/sale_date,US date format
+AMS100345,list_date/sale_date,US date format
+AMS100262,list_date/sale_date,US date format
+AMS101089,list_date/sale_date,US date format
+AMS100639,list_date/sale_date,US date format
+AMS101271,list_date/sale_date,US date format
+AMS100869,list_date/sale_date,US date format
+AMS101126,list_date/sale_date,US date format
+AMS101253,list_date/sale_date,US date format
+AMS101455,list_date/sale_date,US date format
+AMS100031,list_date/sale_date,US date format
+AMS100696,list_date/sale_date,US date format
+AMS101355,list_date/sale_date,US date format
+AMS100109,list_date/sale_date,US date format
+AMS100726,list_date/sale_date,US date format
+AMS101008,list_date/sale_date,US date format
+AMS101015,list_date/sale_date,US date format
+AMS100665,list_date/sale_date,US date format
+AMS100859,list_date/sale_date,US date format
+AMS101208,list_date/sale_date,US date format
+AMS100951,list_date/sale_date,US date format
+AMS100467,list_date/sale_date,US date format
+AMS100925,list_date/sale_date,US date format
+AMS100482,list_date/sale_date,US date format
+AMS100643,list_date/sale_date,US date format
+AMS101361,list_date/sale_date,US date format
+AMS100004,list_date/sale_date,US date format
+AMS100119,list_date/sale_date,US date format
+AMS101302,list_date/sale_date,US date format
+AMS101221,list_date/sale_date,US date format
+AMS100655,list_date/sale_date,US date format
+AMS101073,list_date/sale_date,US date format
+AMS100149,list_date/sale_date,US date format
+AMS101096,list_date/sale_date,US date format
+AMS100084,list_date/sale_date,US date format
+AMS100499,list_date/sale_date,US date format
+AMS100536,list_date/sale_date,US date format
+AMS101094,list_date/sale_date,US date format
+AMS100906,list_date/sale_date,US date format
+AMS100749,list_date/sale_date,US date format
+AMS100694,list_date/sale_date,US date format
+AMS101375,list_date/sale_date,US date format
+AMS100371,list_date/sale_date,US date format
+AMS100325,list_date/sale_date,US date format
+AMS101077,list_date/sale_date,US date format
+AMS100894,list_date/sale_date,US date format
+AMS100542,list_date/sale_date,US date format
+AMS100944,list_date/sale_date,US date format
+AMS100212,list_date/sale_date,US date format
+AMS100884,list_date/sale_date,US date format
+AMS100635,list_date/sale_date,US date format
+AMS101042,list_date/sale_date,US date format
+AMS100250,list_date/sale_date,US date format
+AMS100574,list_date/sale_date,US date format
+AMS100015,list_date/sale_date,US date format
+AMS100270,list_date/sale_date,US date format
+AMS101107,list_date/sale_date,US date format
+AMS100044,list_date/sale_date,US date format
+AMS101223,list_date/sale_date,US date format
+AMS101371,list_date/sale_date,US date format
+AMS100442,list_date/sale_date,US date format
+AMS100114,list_date/sale_date,US date format
+AMS101282,list_date/sale_date,US date format
+AMS100359,list_date/sale_date,US date format
+AMS100453,list_date/sale_date,US date format
+AMS101166,list_date/sale_date,US date format
+AMS100685,list_date/sale_date,US date format
+AMS100579,list_date/sale_date,US date format
+AMS100407,list_date/sale_date,US date format
+AMS100285,list_date/sale_date,US date format
+AMS100380,list_date/sale_date,US date format
+AMS101284,list_date/sale_date,US date format
+AMS101448,list_date/sale_date,US date format
+AMS101407,list_date/sale_date,US date format
+AMS100929,list_date/sale_date,US date format
+AMS100940,list_date/sale_date,US date format
+AMS100423,list_date/sale_date,US date format
+AMS101110,list_date/sale_date,US date format
+AMS100981,list_date/sale_date,US date format
+AMS100324,list_date/sale_date,US date format
+AMS100754,list_date/sale_date,US date format
+AMS100265,list_date/sale_date,US date format
+AMS100513,list_date/sale_date,US date format
+AMS101053,list_date/sale_date,US date format
+AMS100405,list_date/sale_date,US date format
+AMS100661,list_date/sale_date,US date format
+AMS100074,list_date/sale_date,US date format
+AMS101321,list_date/sale_date,US date format
+AMS100067,list_date/sale_date,US date format
+AMS101084,list_date/sale_date,US date format
+AMS100750,list_date/sale_date,US date format
+AMS100895,list_date/sale_date,US date format
+AMS100797,list_date/sale_date,US date format
+AMS100809,list_date/sale_date,US date format
+AMS100274,list_date/sale_date,US date format
+AMS100864,list_date/sale_date,US date format
+AMS101061,list_date/sale_date,US date format
+AMS100806,list_date/sale_date,US date format
+AMS100491,list_date/sale_date,US date format
+AMS100198,list_date/sale_date,US date format
+AMS100777,list_date/sale_date,US date format
+AMS100690,list_date/sale_date,US date format
+AMS100920,list_date/sale_date,US date format
+AMS101044,list_date/sale_date,US date format
+AMS100441,list_date/sale_date,US date format
+AMS100284,list_date/sale_date,US date format
+AMS100727,list_date/sale_date,US date format
+AMS101011,list_date/sale_date,US date format
+AMS100275,list_date/sale_date,US date format
+AMS100901,list_date/sale_date,US date format
+AMS100048,list_date/sale_date,US date format
+AMS100352,list_date/sale_date,US date format
+AMS100543,list_date/sale_date,US date format
+AMS100168,list_date/sale_date,US date format
+AMS100769,list_date/sale_date,US date format
+AMS100942,list_date/sale_date,US date format
+AMS101350,list_date/sale_date,US date format
+AMS101413,list_date/sale_date,US date format
+AMS100496,list_date/sale_date,US date format
+AMS100136,list_date/sale_date,US date format
+AMS101065,list_date/sale_date,US date format
+AMS100734,list_date/sale_date,US date format
+AMS100990,list_date/sale_date,US date format
+AMS100758,list_date/sale_date,US date format
+AMS100230,list_date/sale_date,US date format
+AMS101106,list_date/sale_date,US date format
+AMS100997,list_date/sale_date,US date format
+AMS101313,list_date/sale_date,US date format
+AMS100440,list_date/sale_date,US date format
+AMS100579,dist_school_km,entered in metres
+AMS101386,dist_school_km,entered in metres
+AMS100446,dist_school_km,entered in metres
+AMS101439,dist_school_km,entered in metres
+AMS100523,dist_school_km,entered in metres
+AMS101172,dist_school_km,entered in metres
+AMS100897,dist_school_km,entered in metres
+AMS100042,dist_school_km,entered in metres
+AMS100471,dist_school_km,entered in metres
+AMS101129,dist_school_km,entered in metres
+AMS100103,dist_school_km,entered in metres
+AMS101127,dist_school_km,entered in metres
+AMS101164,dist_school_km,entered in metres
+AMS100004,dist_school_km,entered in metres
+AMS100881,dist_school_km,entered in metres
+AMS100811,days_on_market,negative
+AMS101236,days_on_market,negative
+AMS100678,days_on_market,negative
+AMS100701,days_on_market,negative
+AMS101266,days_on_market,negative
+AMS100105,days_on_market,negative
+AMS100944,days_on_market,negative
+AMS100006,days_on_market,negative
+AMS101113,days_on_market,negative
+AMS100374,days_on_market,negative
+AMS100795,renovation_year,wrong century
+AMS100041,renovation_year,wrong century
+AMS100688,renovation_year,wrong century
+AMS100635,renovation_year,wrong century
+AMS100098,renovation_year,wrong century
+AMS101205,renovation_year,wrong century
+AMS100285,renovation_year,wrong century
+AMS100350,renovation_year,wrong century
+AMS101161,renovation_cost_usd,extra zeros
+AMS100474,renovation_cost_usd,extra zeros
+AMS100410,renovation_cost_usd,extra zeros
+AMS101263,renovation_cost_usd,extra zeros
+AMS100894,renovation_cost_usd,extra zeros
+AMS100189,dist_transit_km,missing
+AMS101435,dist_transit_km,missing
+AMS100833,dist_transit_km,missing
+AMS101295,dist_transit_km,missing
+AMS101350,dist_transit_km,missing
+AMS100049,dist_transit_km,missing
+AMS100311,dist_transit_km,missing
+AMS101072,dist_transit_km,missing
+AMS100611,dist_transit_km,missing
+AMS101414,dist_transit_km,missing
+AMS100742,dist_transit_km,missing
+AMS100784,dist_transit_km,missing
+AMS100783,dist_transit_km,missing
+AMS100491,dist_transit_km,missing
+AMS100025,dist_transit_km,missing
+AMS100488,dist_transit_km,missing
+AMS101354,dist_transit_km,missing
+AMS100744,dist_transit_km,missing
+AMS101055,dist_transit_km,missing
+AMS101294,dist_transit_km,missing
+AMS100915,dist_transit_km,missing
+AMS101240,dist_transit_km,missing
+AMS100270,dist_transit_km,missing
+AMS100899,dist_transit_km,missing
+AMS100778,dist_transit_km,missing
+AMS101200,dist_transit_km,missing
+AMS101372,dist_transit_km,missing
+AMS101204,dist_transit_km,missing
+AMS101325,dist_transit_km,missing
+AMS100765,dist_transit_km,missing
+AMS100837,dist_transit_km,missing
+AMS100821,dist_transit_km,missing
+AMS100286,dist_transit_km,missing
+AMS100482,dist_transit_km,missing
+AMS100055,dist_transit_km,missing
+AMS100229,dist_transit_km,missing
+AMS100994,dist_transit_km,missing
+AMS100746,dist_transit_km,missing
+AMS100922,dist_transit_km,missing
+AMS100016,dist_transit_km,missing
+AMS101303,dist_transit_km,missing
+AMS100867,dist_transit_km,missing
+AMS100338,dist_transit_km,missing
+AMS100022,dist_transit_km,missing
+AMS101027,dist_hospital_km,missing
+AMS100026,dist_hospital_km,missing
+AMS100229,dist_hospital_km,missing
+AMS100851,dist_hospital_km,missing
+AMS101060,dist_hospital_km,missing
+AMS100840,dist_hospital_km,missing
+AMS100987,dist_hospital_km,missing
+AMS100725,dist_hospital_km,missing
+AMS100911,dist_hospital_km,missing
+AMS101203,dist_hospital_km,missing
+AMS100069,dist_hospital_km,missing
+AMS100332,dist_hospital_km,missing
+AMS100305,dist_hospital_km,missing
+AMS100106,dist_hospital_km,missing
+AMS100950,dist_hospital_km,missing
+AMS100813,dist_hospital_km,missing
+AMS100897,dist_hospital_km,missing
+AMS100834,dist_hospital_km,missing
+AMS100732,dist_hospital_km,missing
+AMS100316,dist_hospital_km,missing
+AMS100823,dist_hospital_km,missing
+AMS100774,dist_hospital_km,missing
+AMS101103,dist_hospital_km,missing
+AMS100018,dist_hospital_km,missing
+AMS100995,dist_hospital_km,missing
+AMS100338,dist_hospital_km,missing
+AMS101013,dist_hospital_km,missing
+AMS100417,dist_hospital_km,missing
+AMS100595,dist_hospital_km,missing
+AMS101029,days_on_market,missing
+AMS100496,days_on_market,missing
+AMS101196,days_on_market,missing
+AMS100142,days_on_market,missing
+AMS100829,days_on_market,missing
+AMS100977,days_on_market,missing
+AMS100171,days_on_market,missing
+AMS100711,days_on_market,missing
+AMS100457,days_on_market,missing
+AMS101281,days_on_market,missing
+AMS100192,days_on_market,missing
+AMS100690,days_on_market,missing
+AMS101133,days_on_market,missing
+AMS100384,days_on_market,missing
+AMS100248,days_on_market,missing
+AMS100625,days_on_market,missing
+AMS100913,days_on_market,missing
+AMS100031,days_on_market,missing
+AMS100815,days_on_market,missing
+AMS100054,days_on_market,missing
+AMS101271,days_on_market,missing
+AMS100765,days_on_market,missing
+AMS100820,days_on_market,missing
+AMS100372,days_on_market,missing
+AMS101074,days_on_market,missing
+AMS100831,days_on_market,missing
+AMS101258,days_on_market,missing
+AMS101244,days_on_market,missing
+AMS100580,days_on_market,missing
+AMS101128,days_on_market,missing
+AMS101337,days_on_market,missing
+AMS101450,days_on_market,missing
+AMS100410,days_on_market,missing
+AMS100045,days_on_market,missing
+AMS101393,days_on_market,missing
+AMS100010,days_on_market,missing
+AMS101159,latitude/longitude,missing
+AMS100232,latitude/longitude,missing
+AMS101420,latitude/longitude,missing
+AMS100486,latitude/longitude,missing
+AMS101036,latitude/longitude,missing
+AMS100083,latitude/longitude,missing
+AMS100910,latitude/longitude,missing
+AMS101448,latitude/longitude,missing
+AMS100388,latitude/longitude,missing
+AMS100255,latitude/longitude,missing
+AMS100111,latitude/longitude,missing
+AMS101291,latitude/longitude,missing
+AMS100516,latitude/longitude,missing
+AMS101128,latitude/longitude,missing
+AMS100439,latitude/longitude,missing
+AMS200000,row,reposted listing
+AMS200001,row,reposted listing
+AMS200002,row,reposted listing
+AMS200003,row,reposted listing
+AMS200004,row,reposted listing
+AMS200005,row,reposted listing
+AMS200006,row,reposted listing
+AMS200007,row,reposted listing
+AMS200008,row,reposted listing
+AMS200009,row,reposted listing
+AMS200010,row,reposted listing
+AMS200011,row,reposted listing
+AMS200012,row,reposted listing
+AMS200013,row,reposted listing
+AMS200014,row,reposted listing
+AMS200015,row,reposted listing
+AMS200016,row,reposted listing
+AMS200017,row,reposted listing
+AMS200018,row,reposted listing
+AMS200019,row,reposted listing
+AMS200020,row,reposted listing
+AMS200021,row,reposted listing
+AMS200022,row,reposted listing
+AMS200023,row,reposted listing
+AMS200024,row,reposted listing
+AMS200025,row,reposted listing
+AMS200026,row,reposted listing
+AMS200027,row,reposted listing
+AMS200028,row,reposted listing
+AMS100646,row,exact duplicate
+AMS100622,row,exact duplicate
+AMS100308,row,exact duplicate
+AMS100482,row,exact duplicate
+AMS100221,row,exact duplicate
+AMS100398,row,exact duplicate
+AMS100940,row,exact duplicate

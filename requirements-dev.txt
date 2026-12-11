@@ -1,0 +1,15 @@
+# everything: data generation, training, notebooks, monitoring, tests
+-r requirements.txt
+-r requirements-api.txt
+lightgbm==4.7.0
+Faker==40.69.0
+evidently==0.7.23
+matplotlib==3.11.2
+seaborn==0.13.2
+openpyxl
+tabulate
+liac-arff
+ipykernel
+nbconvert
+pytest
+httpx

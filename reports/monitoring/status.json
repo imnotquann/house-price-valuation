@@ -1,0 +1,68 @@
+[
+  {
+    "scenario": "actual",
+    "description": "Sales of Jan-Jul 2010 as they happened",
+    "status": "OK",
+    "reasons": [],
+    "last_check": "2010-07-27",
+    "drift_share": 0.0,
+    "sales": 50.0,
+    "RMSE": 20919.1622,
+    "MAE": 14997.9988,
+    "MAPE": 0.0945,
+    "median_bias": -0.0022,
+    "coverage_90": 0.94
+  },
+  {
+    "scenario": "price_jump",
+    "description": "Simulated: market rises 1.5 % a month",
+    "status": "RETRAIN",
+    "reasons": [
+      "MAPE above 11.2% in the last 2 checks",
+      "estimates off by -8.7% on average, 2 checks in a row"
+    ],
+    "last_check": "2010-07-27",
+    "drift_share": 0.0,
+    "sales": 50.0,
+    "RMSE": 30872.4272,
+    "MAE": 23319.1002,
+    "MAPE": 0.1213,
+    "median_bias": -0.0874,
+    "coverage_90": 0.84
+  },
+  {
+    "scenario": "new_segment",
+    "description": "Simulated: mostly high-end subdivisions",
+    "status": "WATCH",
+    "reasons": [
+      "68% of features drifted (neighborhood, overall_quality, exterior_quality, ...)"
+    ],
+    "last_check": "2010-07-27",
+    "drift_share": 0.679,
+    "sales": 50.0,
+    "RMSE": 20435.8809,
+    "MAE": 14483.4352,
+    "MAPE": 0.0703,
+    "median_bias": -0.0096,
+    "coverage_90": 0.96
+  },
+  {
+    "scenario": "unit_bug",
+    "description": "Simulated: 40 % of areas sent in m2 instead of sq ft",
+    "status": "DATA ISSUE",
+    "reasons": [
+      "29% of rows have an impossible living_area_m2; fix the feed before retraining",
+      "MAPE above 11.2% in the last 2 checks",
+      "estimates off by -9.6% on average, 2 checks in a row",
+      "90 % range covers fewer than 80 % of sales"
+    ],
+    "last_check": "2010-07-27",
+    "drift_share": 0.107,
+    "sales": 50.0,
+    "RMSE": 63970.3622,
+    "MAE": 45579.7844,
+    "MAPE": 0.2723,
+    "median_bias": -0.0964,
+    "coverage_90": 0.56
+  }
+]

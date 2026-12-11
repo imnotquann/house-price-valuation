@@ -1,0 +1,30 @@
+{
+  "Ridge": {
+    "alpha": 1.77828
+  },
+  "Lasso": {
+    "alpha": 0.00019
+  },
+  "Random Forest": {
+    "max_features": 0.24445,
+    "min_samples_leaf": 1
+  },
+  "XGBoost": {
+    "colsample_bytree": 0.26092,
+    "learning_rate": 0.01746,
+    "max_depth": 4,
+    "min_child_weight": 2,
+    "n_estimators": 1107,
+    "reg_lambda": 2.01597,
+    "subsample": 0.56682
+  },
+  "LightGBM": {
+    "colsample_bytree": 0.20167,
+    "learning_rate": 0.01558,
+    "min_child_samples": 9,
+    "n_estimators": 1323,
+    "num_leaves": 12,
+    "reg_lambda": 10.62801,
+    "subsample": 0.78555
+  }
+}

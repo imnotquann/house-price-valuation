@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ames-valuation-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: PREDICTION_DB
+        value: /tmp/predictions.db
+      - key: FEEDBACK_KEY
+        generateValue: true
